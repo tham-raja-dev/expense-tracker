@@ -1,0 +1,10 @@
+Expense Tracker local package
+
+Requirements: Python 3 (no npm install needed)
+
+1. Open a terminal in this folder.
+2. Run: python3 -m http.server 4173
+3. Open: http://localhost:4173
+4. Stop the server with Ctrl+C.
+
+This is a sample-data preview. It does not import statements, connect to a bank, sign in, or persist changes after refresh. Do not enter real bank data.
