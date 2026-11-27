@@ -122,7 +122,7 @@ function icon(name, size = 20) {
     home: "house", person: "user", back: "chevron-left", next: "chevron-right",
     chevron: "chevron-right", down: "chevron-down",
   };
-  return `<span class="cool-icon" style="--cool-icon:url('/assets/coolicons/line/${aliases[name] || name}.svg');--cool-size:${size}px" aria-hidden="true"></span>`;
+  return `<span class="cool-icon" style="--cool-icon:url('./assets/coolicons/line/${aliases[name] || name}.svg');--cool-size:${size}px" aria-hidden="true"></span>`;
 }
 function categoryIcon(category, size = 16) {
   return icon(category.icon || "tag", size);
